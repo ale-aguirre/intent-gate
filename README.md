@@ -1,5 +1,8 @@
 # intent-gate
 
+[![CI](https://github.com/ale-aguirre/intent-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/ale-aguirre/intent-gate/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-1c1b19)](./LICENSE)
+
 Route LLM-classified intents through a deterministic registry, with a human
 approval gate that the model cannot talk its way past.
 
