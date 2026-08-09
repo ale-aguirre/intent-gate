@@ -7,8 +7,7 @@ Route LLM-classified intents through a deterministic registry, with a human
 approval gate that the model cannot talk its way past.
 
 ```bash
-# not yet on npm — install from the repo
-npm install github:ale-aguirre/intent-gate
+npm install intent-gate
 ```
 
 ## The problem
